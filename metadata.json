@@ -1,0 +1,6 @@
+{
+  "name": "MathWorld",
+  "description": "Videogioco educativo 3D multiplayer online open-world per imparare la matematica esplorando.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
